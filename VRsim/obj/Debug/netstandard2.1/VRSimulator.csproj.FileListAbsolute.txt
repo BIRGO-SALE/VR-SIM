@@ -1,0 +1,10 @@
+C:\Users\wookw\Downloads\Projects\VRsim\bin\Debug\netstandard2.1\VRSimulator.deps.json
+C:\Users\wookw\Downloads\Projects\VRsim\bin\Debug\netstandard2.1\VRSimulator.dll
+C:\Users\wookw\Downloads\Projects\VRsim\bin\Debug\netstandard2.1\VRSimulator.pdb
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.csproj.AssemblyReference.cache
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.AssemblyInfoInputs.cache
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.AssemblyInfo.cs
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.csproj.CoreCompileInputs.cache
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.dll
+C:\Users\wookw\Downloads\Projects\VRsim\obj\Debug\netstandard2.1\VRSimulator.pdb
