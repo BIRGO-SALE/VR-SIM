@@ -1,8 +1,6 @@
 # VR-SIM
 This is a 100% AI made mod for the VR game Gorilla Tag
 
-# VR Simulator
-
 A BepInEx mod for Gorilla Tag that lets you play on desktop while your head and hands replay movements you recorded in VR.
 
 Version 1.14.2. It works offline, in private rooms and in casuals lobbies only. It turns itself off in public lobbies.
